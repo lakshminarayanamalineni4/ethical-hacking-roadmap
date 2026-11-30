@@ -6,7 +6,7 @@ Complete means you can explain, implement, test and revise the concept—not mer
 
 | ID | Submodule | Status | Learned date | Implemented date | Next review | Evidence / notes |
 |---|---|---|---|---|---|---|
-| 1.1 | Network models | Not started | | | | |
+| 1.1 | Network models | Practiced | 2026-11-30 | 2026-11-30 | 2026-12-01 | OSI 7 layers, simplified TCP/IP 4 layers, encapsulation and mapping; observed ipconfig, netstat and loopback ping. Local HTTP server exercise optional/not performed. See learning log and evidence register. |
 | 1.2 | Addressing | Not started | | | | |
 | 1.3 | Ports and protocols | Not started | | | | |
 | 1.4 | DNS | Not started | | | | |
