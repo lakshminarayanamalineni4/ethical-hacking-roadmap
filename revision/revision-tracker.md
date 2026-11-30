@@ -5,6 +5,7 @@ Schedule reviews relative to the date first learned. If a review is weak (score 
 | Concept / ID | Learned date | D+1 date / score | D+7 date / score | D+30 date / score | D+90 date / score | Next action |
 |---|---|---|---|---|---|---|
 | 1.1 Network models | 2026-11-30 | 2026-12-01 / pending | 2026-12-07 / pending | 2026-12-30 / pending | 2027-02-28 / pending | Recall OSI/TCP-IP mapping and request flow; answer three questions on D+1, redo a small observation on D+7, solve a backend scenario on D+30, connect it to security engineering on D+90. |
+| 1.2 Addressing | 2026-11-30 | 2026-12-01 / pending | 2026-12-07 / pending | 2026-12-30 / pending | 2027-02-28 / pending | Recall private/public IPv4, CIDR/subnet membership, MAC/ARP and default gateway; answer three questions on D+1, do a small subnet/routing observation on D+7, solve a Docker/AWS networking scenario on D+30, connect network addressing and segmentation to security on D+90. |
 
 ## How to revise
 - **D+1:** Recall key ideas without notes; answer three questions.
