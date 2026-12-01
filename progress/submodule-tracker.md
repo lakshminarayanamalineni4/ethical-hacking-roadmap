@@ -8,7 +8,7 @@ Complete means you can explain, implement, test and revise the concept—not mer
 |---|---|---|---|---|---|---|
 | 1.1 | Network models | Practiced | 2026-11-30 | 2026-11-30 | 2026-12-01 | OSI 7 layers, simplified TCP/IP 4 layers, encapsulation and mapping; observed ipconfig, netstat and loopback ping. Local HTTP server exercise optional/not performed. See learning log and evidence register. |
 | 1.2 | Addressing | Practiced | 2026-11-30 | 2026-11-30 | 2026-12-01 | Covered IPv4/IPv6 basics, private/public IP, loopback, MAC/ARP, subnet mask/CIDR, same vs different subnets, default gateway. Observed ipconfig; identified private IPv4 and 255.255.255.0 (/24); found Physical Address and gateway; route print -4 showed default route; arp -a displayed entries; gateway ping successful. See learning log and evidence register. |
-| 1.3 | Ports and protocols | Not started | | | | |
+| 1.3 | Ports and protocols | Practiced | 2026-11-30 | 2026-12-01 | 2026-12-01 | Learned TCP vs UDP, port numbers, common service ports, listening sockets, loopback vs wildcard binding, and TCP connection states. Windows netstat showed PostgreSQL listening on 0.0.0.0:5432 and [::]:5432; tasklist identified postgres.exe (PID 17032). Inspected listening, established, TIME_WAIT and CLOSE_WAIT entries. No matching port 8000 entry found. Explained network exposure requirements. See learning log and evidence register. |
 | 1.4 | DNS | Not started | | | | |
 | 1.5 | HTTP and HTTPS | Not started | | | | |
 | 1.6 | Routing and network controls | Not started | | | | |
