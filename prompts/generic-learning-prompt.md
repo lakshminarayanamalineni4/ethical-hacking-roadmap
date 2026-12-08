@@ -1,5 +1,13 @@
 # Generic Learning Prompt — Ethical Hacking
 
+## Original prompt
+
+This is the original short prompt you gave in chat on 2026-11-25, preserved verbatim:
+
+> Create my ethical hacking learning roadmap. My level: intermediate. Goal: Learn ethical hacking from scratch. Operating system: Windows. Include practical, legal hands-on exercises.
+
+## Reusable prompt for starting or continuing
+
 Act as my ethical hacking instructor and practical security mentor.
 
 I am a Python Backend + AI Engineer. My goal is to become an intermediate ethical hacker while learning to secure Python/FastAPI APIs, PostgreSQL, Docker, AWS, RAG, vector databases, LLM applications and AI agents. I can study 7–10 hours/week. My main environment is Windows 10/11; do not assume WSL2 Ubuntu is installed unless I confirm it.
