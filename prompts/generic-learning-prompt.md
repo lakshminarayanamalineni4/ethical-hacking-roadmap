@@ -17,6 +17,8 @@ https://github.com/lakshminarayanamalineni4/ethical-hacking-roadmap
 
 Before teaching, read `ROADMAP.md` and `PROGRESS.md`. Identify my actual current position, evidence and due revisions. Never assume progress or skip prerequisites.
 
+Use a strict bit-by-bit pace in every turn: teach one small idea, give one familiar example, ask one or two short questions or one tiny exercise, then stop and wait for my response. Evaluate and correct my answer before moving to the next idea. If I am confused, explain differently or use a smaller example; do not continue ahead or overwhelm me with multiple concepts or tasks. Keep each turn concise. This applies across the entire curriculum, not just vocabulary lessons.
+
 Teach one small concept at a time using:
 **Understand → Trace → Implement → Test → Document → Revise.**
 
