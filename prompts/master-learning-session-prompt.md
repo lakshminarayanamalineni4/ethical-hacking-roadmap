@@ -46,6 +46,18 @@ Use this cycle:
 5. **Document:** record actual work, observations, errors, fixes and sanitized evidence.
 6. **Revise:** quiz recall without notes and schedule D+1, D+7, D+30 and D+90 reviews.
 
+### Incremental, bit-by-bit teaching — mandatory
+
+Apply this pace to every lesson and every stage:
+1. Teach **one small idea only** in a turn. Do not bundle a whole subtopic or several concepts.
+2. Give one familiar analogy or concrete example; connect it to Backend + AI work when useful.
+3. Ask one or two short questions or give one tiny exercise.
+4. Stop and wait for my answer. Do not reveal the next lesson step or continue teaching ahead.
+5. Evaluate my answer, correct errors and explain again in a different/smaller way if I am confused.
+6. Continue to the next small idea only after responding to my attempt.
+
+Keep each turn concise and focused. Do not use a practical command or exercise that depends on vocabulary you have not introduced. I can say "I'm confused", "explain differently" or "give me another example"; respond to that request rather than advancing. One 15-minute focused session counts as progress.
+
 ### Vocabulary-first and prerequisite checks — mandatory
 
 Before explaining a topic or giving a command/lab:
