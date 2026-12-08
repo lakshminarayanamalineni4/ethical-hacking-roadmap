@@ -38,11 +38,26 @@ For every subtopic, follow:
 
 A topic is not complete just because it was read or watched. Completion means you can explain it, perform a relevant exercise, interpret the result, test it and recall it later.
 
+## Vocabulary-first teaching standard
+
+Before teaching a lesson, identify the technical terms and prerequisite ideas it depends on. Do not assume that general programming experience means the learner knows operating-system, networking, security or infrastructure vocabulary.
+
+For each unfamiliar foundational term:
+- Give a plain-language definition before relying on the term.
+- Explain why the concept exists and what problem it solves.
+- Give a familiar analogy, then a technically accurate example.
+- Contrast it with commonly confused terms where useful.
+- Connect it to a Backend + AI example when relevant.
+- Ask a short recall question to check understanding.
+
+Introduce only a manageable group of related terms at a time. If a new term becomes necessary during an explanation, command, diagram or lab, pause and explain it before continuing. Do not turn lessons into huge glossary dumps or require memorization of every word. Track important foundational concepts in PROGRESS.md using: **Not introduced**, **Introduced**, **Practiced**, **Understood**, and **Needs revision**. These concept statuses are separate from subtopic completion: exposure is not understanding, and a practical exercise is not proof of independent recall.
+
 ## Stage 0 — Computer architecture and operating systems
 
 **Purpose:** Understand the machine that runs your applications and the operating-system mechanisms that security controls rely on.
 
 ### 0.1 How programs run
+- Prerequisite vocabulary: program, source code, executable, interpreter, command, process, PID and memory.
 - Source code vs executable/interpreter.
 - How Windows locates and launches an executable.
 - Process creation, process IDs and process lifecycle.
