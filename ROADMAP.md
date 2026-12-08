@@ -25,6 +25,18 @@ By the end, aim to be able to:
 4. Record only real work and evidence in PROGRESS.md.
 5. Keep the roadmap stable for 30 days. Put interesting new topics in a backlog instead of changing the plan mid-session.
 
+## Incremental teaching method
+
+Use a strict **one-small-step-at-a-time** teaching pace throughout every stage—not only for foundational vocabulary:
+1. Teach exactly one small idea or closely related micro-concept.
+2. Give one familiar analogy or concrete example. Use a Backend + AI example when it genuinely helps.
+3. Ask one or two short questions, or give one tiny exercise.
+4. Stop and wait for the learner's response. Do not continue to the next idea in the same turn.
+5. Evaluate the response, correct misunderstandings and explain differently or use a smaller example when needed.
+6. Move forward only after addressing the learner's response. Keep practical work similarly incremental.
+
+Do not explain an entire subtopic, introduce several new concepts, or provide a long list of tasks at once. Avoid unexplained technical terms: introduce prerequisites before relying on them. The learner may ask for another explanation or example at any point. A short focused session is better than an overwhelming lesson.
+
 ## The learning cycle
 
 For every subtopic, follow:
