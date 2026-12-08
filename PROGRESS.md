@@ -10,6 +10,7 @@
 - Primary environment: Windows 10/11.
 - WSL2 Ubuntu: not installed as of the last confirmed check (2026-12-08). Do not assume it has since been installed.
 - Learning approach: Understand → Trace → Implement → Test → Document → Revise.
+- Teaching pace: one micro-concept per turn; one example; one or two short questions; pause for the learner's response before advancing.
 - Roadmap: [ROADMAP.md](ROADMAP.md).
 - Master learning instructions: [prompts/master-learning-session-prompt.md](prompts/master-learning-session-prompt.md).
 - Reusable generic prompt: [prompts/generic-learning-prompt.md](prompts/generic-learning-prompt.md).
