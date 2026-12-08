@@ -1,0 +1,186 @@
+# Learning Progress, Evidence and Revision
+
+**Single source of truth for what has actually been studied and demonstrated.** Update this file after each learning session. Do not mark work complete based on intention or assumed knowledge.
+
+## Learner settings
+
+- Goal: intermediate practical ethical hacking + strong Backend and AI security.
+- Current role/background: Python Backend + AI Engineer.
+- Time available: 7–10 hours/week.
+- Primary environment: Windows 10/11.
+- WSL2 Ubuntu: not installed as of the last confirmed check (2026-12-08). Do not assume it has since been installed.
+- Learning approach: Understand → Trace → Implement → Test → Document → Revise.
+- Roadmap: [ROADMAP.md](ROADMAP.md).
+- Master learning instructions: [prompts/master-learning-session-prompt.md](prompts/master-learning-session-prompt.md).
+- Reusable generic prompt: [prompts/generic-learning-prompt.md](prompts/generic-learning-prompt.md).
+
+## Current position
+
+**Next learning action:** Stage 0.1 — What happens internally when you run a Python application on Windows?
+
+Why this is next: we agreed to begin with computer architecture and OS fundamentals rather than continue redesigning the roadmap. This is a new foundation stage; it does not erase or invalidate the networking work already done.
+
+**Current habit focus:** Start small, practise instead of replanning, and keep the roadmap frozen for 30 days. A 15-minute session counts.
+
+## Status definitions
+
+- **Not started:** no learning session recorded.
+- **Learning:** currently studying; no practical evidence yet.
+- **Practiced:** explanation and at least one relevant practical exercise recorded.
+- **Revised:** a delayed recall/retest has been completed and scored.
+- **Complete:** can independently explain, implement, test, document and recall the concept.
+
+Do not use “Complete” just because a lesson was read or an exercise was attempted.
+
+## Submodule tracker
+
+### Stage 0 — Computer architecture and operating systems
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 0.1 | How programs run: executable, process, Python launch | Not started | — | **Next action.** Start with Windows PowerShell and Task Manager. | — |
+| 0.2 | CPU, RAM, virtual memory and execution | Not started | — | | — |
+| 0.3 | OS architecture, kernel, user mode and system calls | Not started | — | | — |
+| 0.4 | Linux shell and filesystem | Not started | — | Ubuntu/WSL2 not yet confirmed installed. | — |
+| 0.5 | Linux users, permissions, processes, services and logs | Not started | — | | — |
+| 0.6 | Windows users, processes, services, permissions and logs | Not started | — | | — |
+| 0.7 | Linux/Windows networking and remote access | Not started | — | | — |
+
+### Stage 1 — Networking foundations
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 1.1 | Network models | Practiced | 2026-11-30 | OSI 7 layers, simplified TCP/IP 4 layers, encapsulation and layer mapping. Windows: ipconfig, netstat, successful ping to 127.0.0.1; no matching port 8000 output. Optional local HTTP server exercise not performed. | D+1 and D+7 overdue; D+30 2026-12-30; D+90 2027-02-28 |
+| 1.2 | Addressing | Practiced | 2026-11-30 | IPv4/IPv6 basics, private/public IP, loopback, MAC/ARP, subnet mask/CIDR, subnet membership and default gateway. Observed private IPv4, 255.255.255.0 (/24), Physical Address and gateway; route print -4 showed default route; arp -a displayed entries; gateway ping succeeded. No IPv6 address observed; this does not prove IPv6 is disabled. | D+1 and D+7 overdue; D+30 2026-12-30; D+90 2027-02-28 |
+| 1.3 | Ports and protocols | Practiced | 2026-11-30 | TCP vs UDP, common ports, sockets, listening vs established, loopback vs wildcard binding, TCP states. On 2026-12-01 netstat showed PostgreSQL listening on 0.0.0.0:5432 and [::]:5432; tasklist identified postgres.exe (PID 17032). Observed ESTABLISHED, TIME_WAIT and CLOSE_WAIT. No port 8000 match. Explained conditions required for remote PostgreSQL access. | D+1 and D+7 overdue; D+30 2026-12-30; D+90 2027-02-28 |
+| 1.4 | DNS | Not started | — | | — |
+| 1.5 | HTTP and HTTPS | Not started | — | | — |
+| 1.6 | Routing and network controls | Not started | — | | — |
+| 1.7 | Packet analysis | Not started | — | | — |
+
+### Stage 2 — Security foundations and reconnaissance
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 2.1 | Security principles, CIA and risk | Not started | — | | — |
+| 2.2 | Threat modeling and trust boundaries | Not started | — | | — |
+| 2.3 | Identity, access control and cryptography | Not started | — | | — |
+| 2.4 | Passwords, secrets and secure sessions | Not started | — | | — |
+| 2.5 | Scope, authorization and rules of engagement | Not started | — | | — |
+| 2.6 | Reconnaissance, asset discovery and Nmap | Not started | — | | — |
+| 2.7 | Vulnerability assessment and reporting | Not started | — | | — |
+
+### Stage 3 — Infrastructure and host security
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 3.1 | Linux security and hardening | Not started | — | | — |
+| 3.2 | Windows security and hardening | Not started | — | | — |
+| 3.3 | Network infrastructure and wireless security | Not started | — | Wireless practice only on owned/authorized equipment. | — |
+
+### Stage 4 — Web application and API penetration testing
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 4.1 | Web architecture, HTTP and trust boundaries | Not started | — | | — |
+| 4.2 | Broken access control, IDOR and BOLA | Not started | — | | — |
+| 4.3 | Injection and SQL injection | Not started | — | | — |
+| 4.4 | XSS, CSRF and browser security | Not started | — | | — |
+| 4.5 | Authentication, sessions and tokens | Not started | — | | — |
+| 4.6 | File handling, path traversal and SSRF | Not started | — | | — |
+| 4.7 | API authorization, validation and abuse controls | Not started | — | | — |
+| 4.8 | Burp/ZAP workflow, evidence, fixes and retesting | Not started | — | | — |
+
+### Stage 5 — Backend, cloud, containers and DevSecOps
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 5.1 | Python/FastAPI secure coding | Not started | — | | — |
+| 5.2 | PostgreSQL, Redis, queues and tenant isolation | Not started | — | | — |
+| 5.3 | Docker and container security | Not started | — | | — |
+| 5.4 | AWS IAM, VPC, EC2, S3 and RDS security | Not started | — | | — |
+| 5.5 | ECS/Fargate, ECR, secrets, KMS and audit | Not started | — | | — |
+| 5.6 | CI/CD, dependency and IaC security | Not started | — | | — |
+
+### Stage 6 — AI, LLM and RAG security
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 6.1 | LLM/RAG architecture and attack surface | Not started | — | | — |
+| 6.2 | Prompt injection and sensitive information disclosure | Not started | — | | — |
+| 6.3 | RAG document poisoning and retrieval manipulation | Not started | — | | — |
+| 6.4 | Vector database access control and tenant isolation | Not started | — | | — |
+| 6.5 | Agent/tool security and excessive agency | Not started | — | | — |
+| 6.6 | AI red teaming, evaluation and monitoring | Not started | — | | — |
+
+### Stage 7 — Professional assessment and capstone
+
+| ID | Subtopic | Status | Learned | Practical work / notes | Next review |
+|---|---|---|---|---|---|
+| 7.1 | Web application assessment | Not started | — | | — |
+| 7.2 | API assessment | Not started | — | | — |
+| 7.3 | Cloud/container review | Not started | — | | — |
+| 7.4 | RAG/LLM security assessment | Not started | — | | — |
+| 7.5 | Professional report, remediation and retest | Not started | — | | — |
+| 7.6 | Sanitized portfolio | Not started | — | | — |
+
+## Learning log
+
+Record actual sessions only. A short entry is enough.
+
+| Date | Subtopic | What I understood | What I implemented/tested | Result, difficulty and next action |
+|---|---|---|---|---|
+| 2026-11-30 | 1.1 Network models | OSI and simplified TCP/IP models, encapsulation, IP vs MAC vs ports, TCP vs UDP, DNS and ICMP concepts; connected the layers to FastAPI, PostgreSQL and external LLM connectivity. | Ran ipconfig; inspected netstat; pinged 127.0.0.1; checked port 8000. | Practiced. Local HTTP server/curl exercise not performed. |
+| 2026-11-30 | 1.2 Addressing | IPv4/IPv6 basics, private/public IP, loopback, MAC/ARP, subnet masks/CIDR, same vs different subnet and default gateway. | Observed private IPv4, 255.255.255.0 (/24), Wi-Fi Physical Address and gateway; route print -4, arp -a and gateway ping. | Practiced. No IPv6 address observed in output; no claim that IPv6 is disabled. |
+| 2026-12-01 | 1.3 Ports and protocols | TCP vs UDP, ports, sockets, listening vs established, wildcard vs loopback binding and TCP states. | netstat -ano -p tcp; inspected port 5432; tasklist identified postgres.exe PID 17032; observed 0.0.0.0:5432 and [::]:5432 plus ESTABLISHED, TIME_WAIT and CLOSE_WAIT. | Practiced. Dedicated client-server connection exercise not performed. |
+
+## Practical evidence register
+
+Keep evidence sanitized. Do not record real IP/MAC values, credentials, tokens, private keys, customer data or sensitive production details.
+
+| Date | Authorized scope | Evidence / skill demonstrated | Result / limitation |
+|---|---|---|---|
+| 2026-11-30 | Own Windows machine; local networking and loopback | ipconfig configuration, netstat connection states, successful ping to 127.0.0.1, no matching port 8000 output; explained OSI/TCP-IP layers. | Observations completed. Local HTTP server/curl test not performed. |
+| 2026-11-30 | Own Windows machine; local adapter and gateway | Private IPv4 range, /24 subnet mask, Wi-Fi Physical Address and default gateway; route print -4 default route; arp -a entries; gateway ping; CIDR and subnet reasoning. | Completed. Actual addresses/MAC values intentionally not recorded. No IPv6 address observed; does not mean IPv6 is disabled. |
+| 2026-12-01 | Own Windows machine; passive local TCP inspection | PostgreSQL listening on 0.0.0.0:5432 and [::]:5432; postgres.exe PID 17032; observed listening, established, TIME_WAIT and CLOSE_WAIT states. | Inspection and knowledge check completed. No remote connection attempt or firewall/service configuration change. |
+
+## Spaced revision tracker
+
+Schedule from the first learned date. Reviews marked pending are not completed until the learner attempts them and records a score.
+
+| Subtopic | Learned date | D+1 review | D+7 review | D+30 review | D+90 review |
+|---|---|---|---|---|---|
+| 1.1 Network models | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
+| 1.2 Addressing | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
+| 1.3 Ports and protocols | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
+
+**Revision method**
+- D+1: explain the key ideas without notes and answer three questions.
+- D+7: redraw the flow and repeat a small practical exercise.
+- D+30: solve a new scenario or troubleshoot a related problem.
+- D+90: connect the concept to an engineering/security task and explain it independently.
+
+**Score scale:** 0 = could not recall; 1 = needed notes/help; 2 = mostly recalled; 3 = explained and implemented independently. Record score and date after attempting the review. If score is 0 or 1, revisit the concept and schedule another short review.
+
+## Session backlog
+
+Keep distractions and new ideas here instead of switching topics mid-session.
+
+- [ ] Confirm/install WSL2 Ubuntu when the OS learning path requires it.
+- [ ] Complete optional local HTTP server/curl exercise for networking.
+- [ ] Complete a dedicated local client-server connection exercise for ports/protocols.
+- [ ] Revisit overdue networking reviews without treating them as a reason to postpone starting Stage 0.1.
+
+## Session note template
+
+Copy this after a learning session:
+
+**Date / subtopic:**  
+**What I can explain without notes:**  
+**What I implemented:**  
+**What I tested and expected vs actual result:**  
+**What confused me:**  
+**Backend + AI connection:**  
+**Evidence (sanitized):**  
+**Revision due:**  
+**Next small action:**
