@@ -14,6 +14,7 @@
 - Roadmap: [ROADMAP.md](ROADMAP.md).
 - Master learning instructions: [prompts/master-learning-session-prompt.md](prompts/master-learning-session-prompt.md).
 - Reusable generic prompt: [prompts/generic-learning-prompt.md](prompts/generic-learning-prompt.md).
+- Chat revision index: [CHAT_INDEX.md](CHAT_INDEX.md) — find the conversation for a concept by its suggested title.
 
 ## Current position
 
