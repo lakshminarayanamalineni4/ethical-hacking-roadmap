@@ -16,7 +16,7 @@
 
 ## Current position
 
-**Next learning action:** Stage 0.1 — What happens internally when you run a Python application on Windows?
+**Next learning action:** Stage 0.1 — first build the prerequisite vocabulary, then trace what happens internally when you run a Python application on Windows. The practical process exercise is paused until the terms it uses have been introduced and checked.
 
 Why this is next: we agreed to begin with computer architecture and OS fundamentals rather than continue redesigning the roadmap. This is a new foundation stage; it does not erase or invalidate the networking work already done.
 
@@ -32,13 +32,34 @@ Why this is next: we agreed to begin with computer architecture and OS fundament
 
 Do not use “Complete” just because a lesson was read or an exercise was attempted.
 
+## Foundational concept tracker
+
+Use this tracker for important concepts that a lesson depends on. It is intentionally selective; do not add every unfamiliar word. A concept moves forward only when the learner demonstrates the corresponding evidence.
+
+**Concept statuses**
+- **Not introduced:** not yet explained.
+- **Introduced:** explained, but understanding has not yet been demonstrated.
+- **Practiced:** used in a relevant exercise.
+- **Understood:** explained accurately in the learner's own words, without relying on the lesson text.
+- **Needs revision:** previously demonstrated but later recall or application was weak.
+
+| Concept | First relevant lesson | Status | Evidence / next step |
+|---|---|---|---|
+| Program | 0.1 | Not introduced | Explain with a simple example. |
+| Source code | 0.1 | Not introduced | Distinguish source code from a running application. |
+| Executable | 0.1 | Not introduced | Explain how Windows starts an executable. |
+| Interpreter | 0.1 | Not introduced | Explain Python's role when running a Python file. |
+| Process | 0.1 | Not introduced | Distinguish a program from a running process. |
+| PID | 0.1 | Not introduced | Identify a process using its PID after the concept is taught. |
+| Memory | 0.1 / 0.2 | Not introduced | Introduce only when needed to explain process execution. |
+
 ## Submodule tracker
 
 ### Stage 0 — Computer architecture and operating systems
 
 | ID | Subtopic | Status | Learned | Practical work / notes | Next review |
 |---|---|---|---|---|---|
-| 0.1 | How programs run: executable, process, Python launch | Not started | — | **Next action.** Start with Windows PowerShell and Task Manager. | — |
+| 0.1 | How programs run: executable, process, Python launch | Not started | — | **Next action.** Teach prerequisite vocabulary first (program, source code, executable, interpreter, process and PID). Do not start the process/PID command exercise until these terms have been explained and checked. | — |
 | 0.2 | CPU, RAM, virtual memory and execution | Not started | — | | — |
 | 0.3 | OS architecture, kernel, user mode and system calls | Not started | — | | — |
 | 0.4 | Linux shell and filesystem | Not started | — | Ubuntu/WSL2 not yet confirmed installed. | — |
