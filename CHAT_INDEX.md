@@ -1,0 +1,42 @@
+# ChatGPT Learning Chat Index
+
+Use this file as a searchable map from each learned concept to the ChatGPT conversation where it was taught. The goal is to make revision easy: find the concept here, open the matching chat, and practise recalling it before reading the explanation again.
+
+## How to use this index
+
+1. Keep one conversation for a focused concept or closely related micro-topic. Continue in that conversation while revising the same concept.
+2. At the end of a meaningful learning session, the instructor suggests an exact chat title using the naming format below.
+3. Manually rename the conversation in ChatGPT using that title. GitHub cannot rename ChatGPT conversations or create a direct link to them.
+4. Add a row here only after the concept has actually been taught in that conversation. Do not add planned or not-yet-taught concepts.
+5. When a concept is revisited, update its status or revision note rather than creating duplicate rows. Add a separate row only when it is a genuinely distinct concept/chat.
+6. For privacy and reliability, use the exact chat title as the lookup key. Add a ChatGPT URL only if you choose to copy a real conversation link yourself; never guess or fabricate one.
+
+## Chat title format
+
+Use:
+
+`EH - <roadmap ID> - <short concept name>`
+
+Examples:
+- `EH - 0.1 - What is a Program?`
+- `EH - 0.1 - Source Code vs Executable`
+- `EH - 1.3 - TCP vs UDP`
+
+Keep titles short, specific and easy to search in ChatGPT.
+
+## Concept-to-chat index
+
+No concept chats have been indexed yet. The first entry will be added after the first concept lesson is actually taught.
+
+| Roadmap ID | Concept | Suggested ChatGPT title | Learning status | Revision note |
+|---|---|---|---|---|
+| — | — | — | — | — |
+
+## Status guidance
+
+- **Introduced:** the concept was taught, but independent recall has not yet been demonstrated.
+- **Practiced:** the learner used the concept in a relevant exercise.
+- **Understood:** the learner explained it accurately in their own words.
+- **Needs revision:** later recall or application showed a gap.
+
+Keep this index aligned with `PROGRESS.md`. The progress file remains the source of truth for detailed evidence, scores and revision dates; this file is only the quick conversation finder.
