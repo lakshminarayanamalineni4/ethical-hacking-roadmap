@@ -1,44 +1,35 @@
-# Ethical Hacking Learning System
+# Ethical Hacking + Backend & AI Security
 
-A practical, evidence-driven 24-week learning system for a Windows-based Backend + AI Engineer. This repository is the working source of truth for the roadmap, notes, labs, engineering applications, progress and spaced revision.
+A practical learning repository for an intermediate Backend + AI Engineer working toward intermediate ethical hacking skills and stronger application security.
 
 ## Start here
-1. Read [the roadmap overview](roadmap/overview.md).
-2. Follow the [24-week plan](roadmap/24-week-roadmap.md) in order.
-3. Study one module at a time in [modules/](modules/).
-4. Use the [learning workflow](guides/learning-workflow.md) for every submodule.
-5. Record progress in [progress/submodule-tracker.md](progress/submodule-tracker.md), sessions in [progress/learning-log.md](progress/learning-log.md), and evidence in [progress/evidence-register.md](progress/evidence-register.md).
-6. Schedule D+1, D+7, D+30 and D+90 reviews in [revision/revision-tracker.md](revision/revision-tracker.md).
 
-## Plan at a glance
-| # | Module | Weeks |
-|---|---|---:|
-| 1 | Networking foundations | 1–3 |
-| 2 | Linux and Windows fundamentals | 4–5 |
-| 3 | Security foundations | 6–7 |
-| 4 | Reconnaissance and scanning | 8–9 |
-| 5 | Web application security | 10–13 |
-| 6 | API security | 14–16 |
-| 7 | Network security assessment | 17–19 |
-| 8 | Cloud and container security | 20–21 |
-| 9 | Capstone and portfolio | 22–24 |
+1. Read [ROADMAP.md](ROADMAP.md) for the complete curriculum and learning standards.
+2. Read [PROGRESS.md](PROGRESS.md) for the current position, practical evidence, revision schedule and next action.
+3. Use [the master learning prompt](prompts/master-learning-session-prompt.md) for guided sessions, or [the generic prompt](prompts/generic-learning-prompt.md) for a short reusable instruction.
 
-## Completion rule
-A topic is complete only when you can explain it independently, trace the relevant data/request flow, perform a safe repeatable exercise, test expected and negative cases, document evidence and pass delayed revision.
+## Current learning position
+
+- Existing networking practice: 1.1 Network models, 1.2 Addressing and 1.3 Ports and protocols.
+- Next agreed action: Stage 0.1 — understand what happens internally when a Python application starts on Windows.
+- Environment: Windows 10/11. WSL2 Ubuntu was not installed at the last confirmed check; verify before assuming availability.
+- Study capacity: 7–10 hours/week.
+
+## Simple repository structure
+
+| File | Purpose |
+|---|---|
+| `ROADMAP.md` | All stages, subtopics, practical outcomes and completion criteria |
+| `PROGRESS.md` | Status, learning log, evidence, spaced revision and backlog |
+| `prompts/master-learning-session-prompt.md` | Detailed instructions for repository-aware learning sessions |
+| `prompts/generic-learning-prompt.md` | Short reusable learning prompt |
+
+## Learning standard
+
+Understand → Trace → Implement → Test → Document → Revise.
+
+Progress is based on what you can explain and demonstrate—not the number of topics read or tools installed.
 
 ## Safety
-Only assess systems you own or have explicit written authorization to test. Use isolated local labs and synthetic data. Never commit credentials, tokens, customer data, private keys, production exploit details or sensitive logs. Stop if testing risks availability, data exposure or scope violation.
 
-## Repository map
-- `source-material/`: provenance and reference notes for the original planning document.
-- `roadmap/`: sequence, outcomes, cadence and learning rules.
-- `modules/`: module-level concepts, practical tasks and exit criteria.
-- `guides/`: repeatable study and lab workflow.
-- `backend-ai-security/`: application of security to normal engineering work.
-- `labs/`: safe lab setup and exercise records.
-- `progress/`: status, study sessions and evidence.
-- `revision/`: spaced repetition schedule and outcomes.
-- `resources/`: trusted documentation and practice platforms.
-- `capstone/`: final assessment deliverables and report templates.
-
-The 24 weeks are a planning guide, not a deadline. Extend a module until its exit criteria are met.
+Only test systems you own or have explicit written authorization to assess. Prefer localhost and isolated labs. Do not commit credentials, tokens, private keys, customer data or sensitive logs.
