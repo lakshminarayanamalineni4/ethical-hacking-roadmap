@@ -6,7 +6,8 @@ A practical learning repository for an intermediate Backend + AI Engineer workin
 
 1. Read [ROADMAP.md](ROADMAP.md) for the complete curriculum and learning standards.
 2. Read [PROGRESS.md](PROGRESS.md) for the current position, practical evidence, revision schedule and next action.
-3. Use [the master learning prompt](prompts/master-learning-session-prompt.md) for guided sessions, or [the generic prompt](prompts/generic-learning-prompt.md) for a short reusable instruction.
+3. Use [CHAT_INDEX.md](CHAT_INDEX.md) to find the ChatGPT conversation for a concept you want to revise.
+4. Use [the master learning prompt](prompts/master-learning-session-prompt.md) for guided sessions, or [the generic prompt](prompts/generic-learning-prompt.md) for a short reusable instruction.
 
 ## Current learning position
 
@@ -21,6 +22,7 @@ A practical learning repository for an intermediate Backend + AI Engineer workin
 |---|---|
 | `ROADMAP.md` | All stages, subtopics, practical outcomes and completion criteria |
 | `PROGRESS.md` | Status, learning log, evidence, spaced revision and backlog |
+| `CHAT_INDEX.md` | Searchable index of ChatGPT chats by learned concept and suggested chat title |
 | `prompts/master-learning-session-prompt.md` | Detailed instructions for repository-aware learning sessions |
 | `prompts/generic-learning-prompt.md` | Short reusable learning prompt |
 
