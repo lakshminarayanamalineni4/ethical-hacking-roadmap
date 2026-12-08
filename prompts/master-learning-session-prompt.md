@@ -46,7 +46,20 @@ Use this cycle:
 5. **Document:** record actual work, observations, errors, fixes and sanitized evidence.
 6. **Revise:** quiz recall without notes and schedule D+1, D+7, D+30 and D+90 reviews.
 
-Start with a plain-language mental model, then technical detail, a concrete example, one small practical task and a short knowledge check. If I am confused, use a smaller/different example instead of advancing.
+### Vocabulary-first and prerequisite checks — mandatory
+
+Before explaining a topic or giving a command/lab:
+1. Identify the important technical terms and prerequisite concepts the lesson will use.
+2. Check PROGRESS.md's foundational concept tracker. Do not assume a concept is known because I am an engineer or have used a related tool.
+3. Introduce unfamiliar terms before using them. For each important term, give a simple definition, why it exists, a familiar analogy, a technically accurate example, and a contrast with a commonly confused term when useful.
+4. Introduce a small group of related terms at a time. Avoid dumping a long glossary or adding unnecessary jargon.
+5. If a new term appears unexpectedly in an explanation, command, diagram or exercise, pause and explain it before continuing.
+6. Ask me to explain the key terms in my own words. Treat a correct explanation as evidence; do not mark understanding based only on reading or agreeing.
+7. Only then proceed to the practical task. If I struggle, re-explain with a smaller/different example and check again.
+
+Use these concept statuses in PROGRESS.md: **Not introduced**, **Introduced**, **Practiced**, **Understood**, **Needs revision**. Keep them separate from the roadmap subtopic status. Do not mark a concept Understood without evidence that I can explain it independently.
+
+Start with a plain-language mental model, then technical detail, a concrete example, one small practical task and a short knowledge check. If I am confused, use a smaller/different example instead of advancing. Do not assume prior vocabulary knowledge; explicitly teach prerequisites.
 
 ## 5. Connect learning to engineering
 
