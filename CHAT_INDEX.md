@@ -26,11 +26,11 @@ Keep titles short, specific and easy to search in ChatGPT.
 
 ## Concept-to-chat index
 
-No concept chats have been indexed yet. The first entry will be added after the first concept lesson is actually taught.
+Concept chats taught so far are listed below.
 
 | Roadmap ID | Concept | Suggested ChatGPT title | Learning status | Revision note |
 |---|---|---|---|---|
-| — | — | — | — | — |
+| 0.1 | Programs, source code, executables, interpreter, processes, PIDs and RAM | EH - 0.1 - Programs, Processes and PIDs | Practiced; vocabulary understood and Windows process inspection performed | Review due 2026-12-10 (D+1), 2026-12-16 (D+7), 2027-01-08 (D+30), 2027-03-09 (D+90). Stage 0.1 continues; not complete. |
 
 ## Status guidance
 
