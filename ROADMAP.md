@@ -64,6 +64,20 @@ For each unfamiliar foundational term:
 
 Introduce only a manageable group of related terms at a time. If a new term becomes necessary during an explanation, command, diagram or lab, pause and explain it before continuing. Do not turn lessons into huge glossary dumps or require memorization of every word. Track important foundational concepts in PROGRESS.md using: **Not introduced**, **Introduced**, **Practiced**, **Understood**, and **Needs revision**. These concept statuses are separate from subtopic completion: exposure is not understanding, and a practical exercise is not proof of independent recall.
 
+## Command literacy and safe execution — mandatory for every practical lesson
+
+Never ask the learner to run a command blindly or imply that memorizing commands is the goal. Before each new command (including PowerShell, Linux, Python, Git, Docker, cloud CLI and security tools):
+1. **Purpose:** explain in plain language what question the command answers or what task it performs, and why it is needed now.
+2. **Breakdown:** explain the command name, important arguments/options, paths, pipes, filters, variables and unfamiliar symbols/operators. Explain only the meaningful parts needed at this stage; do not overwhelm the learner with a full shell-language lecture.
+3. **Expected result:** show a representative/sanitized example of the output and explain what to look for. Clearly distinguish example output from the learner's actual result.
+4. **Impact and safety:** classify it as read-only, state-changing, installation/configuration, network/security testing, or potentially destructive. Explain what it reads, creates, changes, sends or stops; identify the target/scope and likely side effects. Prefer read-only and reversible steps first.
+5. **Execution:** give one small command or command group at a time, wait for the learner's result, then interpret it before proceeding. Do not chain commands in ways that hide intermediate results.
+6. **Verification/undo:** for any change, explain how to verify it and how to reverse it when practical. Get explicit confirmation before consequential changes; do not run destructive or disruptive actions as routine exercises.
+
+A learner may safely execute a well-scoped read-only command after its purpose, key parts, expected output and privacy implications have been explained; they do not need to master every syntax detail first. However, never say “just run this” without explanation. Explain commands that expose process command lines, environment variables, network details or logs may reveal secrets or personal information; ask the learner to redact sensitive output before sharing. Use placeholders for identifiers and paths, and tell the learner exactly what to replace. If a command's effect or target is uncertain, stop and clarify rather than guess.
+
+Build command fluency gradually: first explain and guide; later ask the learner to predict output and modify safe parameters; eventually let them choose and justify commands independently. Assess understanding of what a command does and how to interpret its result—not rote memorization.
+
 ## Stage 0 — Computer architecture and operating systems
 
 **Purpose:** Understand the machine that runs your applications and the operating-system mechanisms that security controls rely on.
