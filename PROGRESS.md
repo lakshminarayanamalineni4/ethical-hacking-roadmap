@@ -18,7 +18,7 @@
 
 ## Current position
 
-**Next learning action:** Stage 0.1 — first build the prerequisite vocabulary, then trace what happens internally when you run a Python application on Windows. The practical process exercise is paused until the terms it uses have been introduced and checked.
+**Next learning action:** Continue Stage 0.1 by tracing the Python application startup and process lifecycle on Windows. The prerequisite vocabulary and first process-inspection exercise have been practiced; do not mark Stage 0.1 complete yet.
 
 Why this is next: we agreed to begin with computer architecture and OS fundamentals rather than continue redesigning the roadmap. This is a new foundation stage; it does not erase or invalidate the networking work already done.
 
@@ -47,13 +47,13 @@ Use this tracker for important concepts that a lesson depends on. It is intentio
 
 | Concept | First relevant lesson | Status | Evidence / next step |
 |---|---|---|---|
-| Program | 0.1 | Not introduced | Explain with a simple example. |
-| Source code | 0.1 | Not introduced | Distinguish source code from a running application. |
-| Executable | 0.1 | Not introduced | Explain how Windows starts an executable. |
-| Interpreter | 0.1 | Not introduced | Explain Python's role when running a Python file. |
-| Process | 0.1 | Not introduced | Distinguish a program from a running process. |
-| PID | 0.1 | Not introduced | Identify a process using its PID after the concept is taught. |
-| Memory | 0.1 / 0.2 | Not introduced | Introduce only when needed to explain process execution. |
+| Program | 0.1 | Understood | Defined as instructions that tell a computer what to do; explained with a recipe analogy. |
+| Source code | 0.1 | Understood | Identified written Python instructions as source code and distinguished them from program output. |
+| Executable | 0.1 | Understood | Identified `python.exe` as the executable used to launch the Python interpreter; one interpreter can run multiple Python files. |
+| Interpreter | 0.1 | Understood | Explained that the Python interpreter reads/processes source code and executes its instructions. |
+| Process | 0.1 | Understood | Distinguished a program from its running instance. |
+| PID | 0.1 | Understood | Used `tasklist` and CIM process inspection to observe process IDs. |
+| Memory | 0.1 / 0.2 | Understood | Identified RAM as temporary working memory used by a running process; distinguished it from persistent storage. |
 
 ## Submodule tracker
 
@@ -61,7 +61,7 @@ Use this tracker for important concepts that a lesson depends on. It is intentio
 
 | ID | Subtopic | Status | Learned | Practical work / notes | Next review |
 |---|---|---|---|---|---|
-| 0.1 | How programs run: executable, process, Python launch | Not started | — | **Next action.** Teach prerequisite vocabulary first (program, source code, executable, interpreter, process and PID). Do not start the process/PID command exercise until these terms have been explained and checked. | — |
+| 0.1 | How programs run: executable, process, Python launch | Practiced | 2026-12-09 | Introduced and checked program, source code, executable, interpreter, process, PID and RAM. On Windows with Python 3.12.16, started the interactive interpreter, ran `print()`, used `tasklist`, and inspected `ProcessId`, `ParentProcessId`, `ExecutablePath` and `CommandLine` with CIM. Observed two Python processes (PIDs 13928 and 35456 in that session) and a parent-child relationship (13928 → 35456). The interactive session was left open during inspection; the exact PID-to-interactive-session mapping was not independently confirmed. Continue tracing startup/lifecycle; this is not yet Stage 0.1 completion. | D+1 2026-12-10; D+7 2026-12-16; D+30 2027-01-08; D+90 2027-03-09 |
 | 0.2 | CPU, RAM, virtual memory and execution | Not started | — | | — |
 | 0.3 | OS architecture, kernel, user mode and system calls | Not started | — | | — |
 | 0.4 | Linux shell and filesystem | Not started | — | Ubuntu/WSL2 not yet confirmed installed. | — |
@@ -156,6 +156,7 @@ Record actual sessions only. A short entry is enough.
 | 2026-11-30 | 1.1 Network models | OSI and simplified TCP/IP models, encapsulation, IP vs MAC vs ports, TCP vs UDP, DNS and ICMP concepts; connected the layers to FastAPI, PostgreSQL and external LLM connectivity. | Ran ipconfig; inspected netstat; pinged 127.0.0.1; checked port 8000. | Practiced. Local HTTP server/curl exercise not performed. |
 | 2026-11-30 | 1.2 Addressing | IPv4/IPv6 basics, private/public IP, loopback, MAC/ARP, subnet masks/CIDR, same vs different subnet and default gateway. | Observed private IPv4, 255.255.255.0 (/24), Wi-Fi Physical Address and gateway; route print -4, arp -a and gateway ping. | Practiced. No IPv6 address observed in output; no claim that IPv6 is disabled. |
 | 2026-12-01 | 1.3 Ports and protocols | TCP vs UDP, ports, sockets, listening vs established, wildcard vs loopback binding and TCP states. | netstat -ano -p tcp; inspected port 5432; tasklist identified postgres.exe PID 17032; observed 0.0.0.0:5432 and [::]:5432 plus ESTABLISHED, TIME_WAIT and CLOSE_WAIT. | Practiced. Dedicated client-server connection exercise not performed. |
+| 2026-12-09 | 0.1 | Program, source code, executable, interpreter, process, PID and RAM; distinguished program vs process and explained parent-child process relationship. | Checked Python 3.12.16; started interactive Python; executed `print("Hello from my Python process")`; used `tasklist /FI "IMAGENAME eq python.exe"`; inspected Python processes with `Get-CimInstance Win32_Process` and `Format-List` to view PID, parent PID, executable path and command line. | Vocabulary checks answered correctly. Observed two Python processes and parent PID 13928 → child PID 35456. Exact mapping of either PID to the interactive REPL was not confirmed. Continue Stage 0.1 with a fuller startup/lifecycle trace. |
 
 ## Practical evidence register
 
@@ -166,6 +167,7 @@ Keep evidence sanitized. Do not record real IP/MAC values, credentials, tokens, 
 | 2026-11-30 | Own Windows machine; local networking and loopback | ipconfig configuration, netstat connection states, successful ping to 127.0.0.1, no matching port 8000 output; explained OSI/TCP-IP layers. | Observations completed. Local HTTP server/curl test not performed. |
 | 2026-11-30 | Own Windows machine; local adapter and gateway | Private IPv4 range, /24 subnet mask, Wi-Fi Physical Address and default gateway; route print -4 default route; arp -a entries; gateway ping; CIDR and subnet reasoning. | Completed. Actual addresses/MAC values intentionally not recorded. No IPv6 address observed; does not mean IPv6 is disabled. |
 | 2026-12-01 | Own Windows machine; passive local TCP inspection | PostgreSQL listening on 0.0.0.0:5432 and [::]:5432; postgres.exe PID 17032; observed listening, established, TIME_WAIT and CLOSE_WAIT states. | Inspection and knowledge check completed. No remote connection attempt or firewall/service configuration change. |
+| 2026-12-09 | Own Windows machine; Python process inspection | Started Python 3.12.16 interactive interpreter, executed a print instruction, listed `python.exe` processes and inspected PID, parent PID, executable path and command line. | Observed two Python processes and parent-child relationship PID 13928 → PID 35456. Exact PID of the interactive REPL was not independently established; no process was terminated or modified. |
 
 ## Spaced revision tracker
 
@@ -176,6 +178,7 @@ Schedule from the first learned date. Reviews marked pending are not completed u
 | 1.1 Network models | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
 | 1.2 Addressing | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
 | 1.3 Ports and protocols | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
+| 0.1 Programs and processes | 2026-12-09 | 2026-12-10 — Pending | 2026-12-16 — Pending | 2027-01-08 — Pending | 2027-03-09 — Pending |
 
 **Revision method**
 - D+1: explain the key ideas without notes and answer three questions.
