@@ -31,6 +31,7 @@ Concept chats taught so far are listed below.
 | Roadmap ID | Concept | Suggested ChatGPT title | Learning status | Revision note |
 |---|---|---|---|---|
 | 0.1 | Programs, source code, executables, interpreter, processes, PIDs and RAM | EH - 0.1 - Programs, Processes and PIDs | Practiced; vocabulary understood and Windows process inspection performed | Review due 2026-12-10 (D+1), 2026-12-16 (D+7), 2027-01-08 (D+30), 2027-03-09 (D+90). Stage 0.1 continues; not complete. |
+| 0.2 | CPU, RAM, virtual memory, stack, heap, binary, hexadecimal, bits/bytes and network data-rate conversions | EH - 0.2 - CPU, Memory, Stack, Heap, Binary & Hex | Learning; conceptual explanations and knowledge checks completed; no dedicated practical exercise yet | Learned 2026-12-10. Reviews due 2026-12-11 (D+1), 2026-12-17 (D+7), 2027-01-09 (D+30), 2027-03-10 (D+90). Stage 0.2 remains in progress. |
 
 ## Status guidance
 
