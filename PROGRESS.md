@@ -18,7 +18,7 @@
 
 ## Current position
 
-**Next learning action:** Continue Stage 0.1 by tracing the Python application startup and process lifecycle on Windows. The prerequisite vocabulary and first process-inspection exercise have been practiced; do not mark Stage 0.1 complete yet.
+**Next learning action:** Continue Stage 0.1 with the next required learning activity: trace how Windows starts a Python application and how its process uses CPU and memory. The learner has chosen not to perform the optional exact-PID-to-command-line identification; do not treat that as a blocker or required task. Stage 0.1 remains in progress.
 
 Why this is next: we agreed to begin with computer architecture and OS fundamentals rather than continue redesigning the roadmap. This is a new foundation stage; it does not erase or invalidate the networking work already done.
 
@@ -54,6 +54,14 @@ Use this tracker for important concepts that a lesson depends on. It is intentio
 | Process | 0.1 | Understood | Distinguished a program from its running instance. |
 | PID | 0.1 | Understood | Used `tasklist` and CIM process inspection to observe process IDs. |
 | Memory | 0.1 / 0.2 | Understood | Identified RAM as temporary working memory used by a running process; distinguished it from persistent storage. |
+| CPU | 0.2 | Understood | Described the CPU as the component that executes instructions; used a worker analogy. |
+| Virtual memory | 0.2 | Understood | Explained virtual memory as an OS memory-management mechanism and distinguished it from SSD storage; identified the page file as disk space Windows may use to support virtual memory. |
+| Stack | 0.2 | Understood | Explained that the call stack tracks active function calls/frames and follows last-in, first-out order. |
+| Heap | 0.2 | Understood | Explained that Python objects such as lists are generally heap-allocated; correctly reasoned that a list can outlive its creating function while a reference remains. |
+| Binary | 0.2 | Understood | Converted 1010₂ to 10 and 1101₂ to 13; explained why binary is used to represent digital states. |
+| Hexadecimal | 0.2 | Understood | Identified digits 0–9 and A–F; answered A₁₆ = 10, 2F₁₆ = 47 and 10₁₆ = 16, distinguishing hexadecimal from decimal and binary. |
+| Bits and bytes | 0.2 | Understood | Recalled 8 bits per byte; correctly calculated 3 bytes = 24 bits and 5 bytes = 40 bits; used decimal KB conversion (5 KB = 5,000 bytes). |
+| Network data rates | 0.2 | Understood | Distinguished Mbps (megabits/s) from MB/s (megabytes/s); correctly converted 80 Mbps = 10 MB/s and 40 Mbps = 5 MB/s. |
 
 ## Submodule tracker
 
@@ -61,8 +69,8 @@ Use this tracker for important concepts that a lesson depends on. It is intentio
 
 | ID | Subtopic | Status | Learned | Practical work / notes | Next review |
 |---|---|---|---|---|---|
-| 0.1 | How programs run: executable, process, Python launch | Practiced | 2026-12-09 | Introduced and checked program, source code, executable, interpreter, process, PID and RAM. On Windows with Python 3.12.16, started the interactive interpreter, ran `print()`, used `tasklist`, and inspected `ProcessId`, `ParentProcessId`, `ExecutablePath` and `CommandLine` with CIM. Observed two Python processes (PIDs 13928 and 35456 in that session) and a parent-child relationship (13928 → 35456). The interactive session was left open during inspection; the exact PID-to-interactive-session mapping was not independently confirmed. Continue tracing startup/lifecycle; this is not yet Stage 0.1 completion. | D+1 2026-12-10; D+7 2026-12-16; D+30 2027-01-08; D+90 2027-03-09 |
-| 0.2 | CPU, RAM, virtual memory and execution | Not started | — | | — |
+| 0.1 | How programs run: executable, process, Python launch | Practiced | 2026-12-09 to 2026-12-10 | Introduced and checked program, source code, executable, interpreter, process, PID and RAM. On Windows with Python 3.12.16, started the interactive interpreter, ran `print()`, used `tasklist`, and inspected `ProcessId`, `ParentProcessId`, `ExecutablePath` and `CommandLine` with CIM. Observed two Python processes (PIDs 13928 and 35456 in the 2026-12-09 session) and a parent-child relationship (13928 → 35456). On 2026-12-10, started a Python `input()` call and, from a second terminal, observed two `python.exe` entries (PIDs 7536 and 9272) with `tasklist | grep -i python` while the program waited. The exact PID-to-waiting-command mapping was not checked; the learner chose to skip that optional identification. Continue Stage 0.1; not complete. | D+1 2026-12-10; D+7 2026-12-16; D+30 2027-01-08; D+90 2027-03-09 |
+| 0.2 | CPU, RAM, virtual memory and execution | Learning | 2026-12-10 | Conceptual knowledge checks: CPU executes instructions; RAM is fast temporary working memory; virtual memory/page file; stack and heap; Python object references and lifetime; binary and hexadecimal conversions; bits/bytes and decimal storage units; Mbps vs MB/s conversions. No dedicated practical implementation/test has been completed. Remaining roadmap ideas include CPU cores, threads, scheduling, context switching and process isolation. Do not mark complete. | D+1 2026-12-11; D+7 2026-12-17; D+30 2027-01-09; D+90 2027-03-10 |
 | 0.3 | OS architecture, kernel, user mode and system calls | Not started | — | | — |
 | 0.4 | Linux shell and filesystem | Not started | — | Ubuntu/WSL2 not yet confirmed installed. | — |
 | 0.5 | Linux users, permissions, processes, services and logs | Not started | — | | — |
@@ -157,6 +165,8 @@ Record actual sessions only. A short entry is enough.
 | 2026-11-30 | 1.2 Addressing | IPv4/IPv6 basics, private/public IP, loopback, MAC/ARP, subnet masks/CIDR, same vs different subnet and default gateway. | Observed private IPv4, 255.255.255.0 (/24), Wi-Fi Physical Address and gateway; route print -4, arp -a and gateway ping. | Practiced. No IPv6 address observed in output; no claim that IPv6 is disabled. |
 | 2026-12-01 | 1.3 Ports and protocols | TCP vs UDP, ports, sockets, listening vs established, wildcard vs loopback binding and TCP states. | netstat -ano -p tcp; inspected port 5432; tasklist identified postgres.exe PID 17032; observed 0.0.0.0:5432 and [::]:5432 plus ESTABLISHED, TIME_WAIT and CLOSE_WAIT. | Practiced. Dedicated client-server connection exercise not performed. |
 | 2026-12-09 | 0.1 | Program, source code, executable, interpreter, process, PID and RAM; distinguished program vs process and explained parent-child process relationship. | Checked Python 3.12.16; started interactive Python; executed `print("Hello from my Python process")`; used `tasklist /FI "IMAGENAME eq python.exe"`; inspected Python processes with `Get-CimInstance Win32_Process` and `Format-List` to view PID, parent PID, executable path and command line. | Vocabulary checks answered correctly. Observed two Python processes and parent PID 13928 → child PID 35456. Exact mapping of either PID to the interactive REPL was not confirmed. Continue Stage 0.1 with a fuller startup/lifecycle trace. |
+| 2026-12-10 | 0.1 | Reinforced that a program waiting at `input()` remains a running process and has a process ID. | Started `python -c "input('Python is waiting. Press Enter to exit...')"` in one Git Bash terminal; while it waited, ran `tasklist | grep -i python` in a second terminal. | Two `python.exe` entries appeared (PIDs 7536 and 9272). The exact PID belonging to the waiting command was not identified; the learner explicitly chose to skip that optional mapping. No process was terminated or modified. |
+| 2026-12-10 | 0.2 | Understood CPU as the instruction-executing component; RAM vs storage; virtual memory/page file; stack vs heap and object lifetime; binary and hexadecimal; bits/bytes; Mbps vs MB/s. | Answered short conceptual and arithmetic knowledge checks, including binary/hex conversions and data-rate conversions. | Conceptual learning only; no dedicated practical implementation or system inspection for 0.2 yet. Continue with the remaining 0.2 ideas and practical work when appropriate. |
 
 ## Practical evidence register
 
@@ -168,6 +178,7 @@ Keep evidence sanitized. Do not record real IP/MAC values, credentials, tokens, 
 | 2026-11-30 | Own Windows machine; local adapter and gateway | Private IPv4 range, /24 subnet mask, Wi-Fi Physical Address and default gateway; route print -4 default route; arp -a entries; gateway ping; CIDR and subnet reasoning. | Completed. Actual addresses/MAC values intentionally not recorded. No IPv6 address observed; does not mean IPv6 is disabled. |
 | 2026-12-01 | Own Windows machine; passive local TCP inspection | PostgreSQL listening on 0.0.0.0:5432 and [::]:5432; postgres.exe PID 17032; observed listening, established, TIME_WAIT and CLOSE_WAIT states. | Inspection and knowledge check completed. No remote connection attempt or firewall/service configuration change. |
 | 2026-12-09 | Own Windows machine; Python process inspection | Started Python 3.12.16 interactive interpreter, executed a print instruction, listed `python.exe` processes and inspected PID, parent PID, executable path and command line. | Observed two Python processes and parent-child relationship PID 13928 → PID 35456. Exact PID of the interactive REPL was not independently established; no process was terminated or modified. |
+| 2026-12-10 | Own Windows machine; local Python process observation | Started a Python command waiting at `input()` and observed `python.exe` entries with `tasklist | grep -i python` from a second Git Bash terminal. | Two Python processes were listed (PIDs 7536 and 9272). Exact mapping to the waiting command was not checked by learner choice; no process was changed or stopped. |
 
 ## Spaced revision tracker
 
@@ -179,6 +190,7 @@ Schedule from the first learned date. Reviews marked pending are not completed u
 | 1.2 Addressing | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
 | 1.3 Ports and protocols | 2026-11-30 | 2026-12-01 — Pending/overdue | 2026-12-07 — Pending/overdue | 2026-12-30 — Pending | 2027-02-28 — Pending |
 | 0.1 Programs and processes | 2026-12-09 | 2026-12-10 — Pending | 2026-12-16 — Pending | 2027-01-08 — Pending | 2027-03-09 — Pending |
+| 0.2 CPU, memory and execution | 2026-12-10 | 2026-12-11 — Pending | 2026-12-17 — Pending | 2027-01-09 — Pending | 2027-03-10 — Pending |
 
 **Revision method**
 - D+1: explain the key ideas without notes and answer three questions.
